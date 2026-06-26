@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Literacy for Seniors</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Understanding AI</h1>
+    <p class="subtitle">A friendly guide for everyone</p>
+  </header>
+
+  <main>
+    <section class="lesson" id="what-is-ai">
+      <h2>What is Artificial Intelligence?</h2>
+      <p>
+        Artificial Intelligence, or AI, is a computer program that can learn and
+        make decisions — similar to how a person thinks, but much faster.
+      </p>
+      <p>
+        You've already used AI! When your phone suggests the next word as you
+        type a message, that's AI. When a streaming service recommends a show
+        you might like, that's AI too.
+      </p>
+    </section>
+
+    <section class="lesson" id="is-it-safe">
+      <h2>Is AI Safe to Use?</h2>
+      <p>
+        AI tools are generally safe, but it's important to use them wisely.
+        Here are a few simple rules:
+      </p>
+      <ul>
+        <li>Never share your passwords or bank details with an AI.</li>
+        <li>AI can make mistakes — always double-check important information.</li>
+        <li>If something feels wrong, trust your instincts and ask a family member.</li>
+      </ul>
+    </section>
+
+    <section class="lesson" id="try-it">
+      <h2>Try It Yourself</h2>
+      <p>Type a question below and see how an AI might respond.</p>
+      <div class="chat-box">
+        <input
+          type="text"
+          id="user-input"
+          placeholder="e.g. What is the weather like?"
+          aria-label="Type your question here"
+        />
+        <button id="ask-btn" onclick="handleQuestion()">Ask</button>
+      </div>
+      <div id="response-area" role="region" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with care for lifelong learners &middot; <a href="https://github.com/mmelvinlee/ai-literacy-seniors">View on GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
